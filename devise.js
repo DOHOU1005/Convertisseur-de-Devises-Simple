@@ -8,14 +8,7 @@ var cfa = 655.96
 var cad = 1.36
 var montant1 = 100 ;
 var montant2 = 50000 ;
-var deviseDepart 
-var deviseArrivee
-var mEur
-var mUsd1
-var mUsd2
-var mGbp
-var mCfa
-var mCad
+
 
 console.log("")
 
